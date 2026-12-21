@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="DIAMOND DISTRICT — descubre fragancias originales, encuentra tu esencia.">
+  <title>DIAMOND DISTRICT — Universo de Fragancias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="DIAMOND DISTRICT inicio"><span class="brand-mark">D<span>◆</span>D</span><span class="brand-name">DIAMOND <b>DISTRICT</b></span></a>
+    <nav><a href="#catalogo">Colección</a><a href="#nosotros">La esencia</a></nav>
+    <a class="top-cta" href="#catalogo">Explorar <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> THE FRAGRANCE EDITION</p>
+        <h1>Tu esencia.<br><em>Tu distinción.</em></h1>
+        <p class="hero-text">Una selección de fragancias para dejar huella sin decir una palabra.</p>
+        <a class="button button-light" href="#catalogo">Descubrir colección <span>↗</span></a>
+        <div class="hero-foot"><span>01 — 04</span><span>ORIGINAL FRAGRANCES · EST. 2026</span></div>
+      </div>
+      <div class="hero-art" aria-label="Composición editorial de fragancias">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-monogram">D<span>◆</span>D</div>
+        <div class="hero-caption"><span>SCENT IS<br>IDENTITY</span><b>DD / 001</b></div>
+      </div>
+    </section>
+
+    <section class="intro-strip" id="nosotros"><span>SELECCIÓN CURADA</span><p>Fragancias que acompañan tu historia, tu ritmo y tu manera de estar en el mundo.</p><span>100% ORIGINAL</span></section>
+
+    <section class="catalog section-wrap" id="catalogo">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION / 2026</p><h2>Encuentra tu <em>firma.</em></h2></div><p class="muted">Explora por nombre, marca o notas.<br>La fragancia correcta empieza aquí.</p></div>
+      <div class="filter-panel">
+        <label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Buscar fragancia, marca o nota…" aria-label="Buscar"></label>
+        <select id="brandFilter" aria-label="Filtrar por marca"><option value="">Todas las marcas</option></select>
+        <select id="genderFilter" aria-label="Filtrar por género"><option value="">Todos los perfiles</option><option value="Hombre">Hombre</option><option value="Mujer">Mujer</option><option value="Unisex">Unisex</option></select>
+        <select id="categoryFilter" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option><option value="Diseñador">Diseñador</option><option value="Nicho">Nicho</option><option value="Árabe">Árabe</option></select>
+      </div>
+      <div class="catalog-meta"><span id="resultCount">Cargando colección…</span><button id="clearFilters" class="text-button">Limpiar filtros ×</button></div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      <div id="emptyState" class="empty-state" hidden><span>DD / 00</span><h3>No encontramos esa esencia.</h3><p>Prueba con otro nombre, marca o nota.</p></div>
+    </section>
+
+    <section class="manifesto">
+      <p class="eyebrow">DIAMOND DISTRICT / PHILOSOPHY</p><h2>No sigas tendencias.<br><em>Deja tu rastro.</em></h2><p>El aroma es una forma silenciosa de expresión. Elige el que habla por ti.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">D<span>◆</span>D</span><span class="brand-name">DIAMOND <b>DISTRICT</b></span></a><span>FRAGANCIAS 100% ORIGINALES</span><span>© <span id="year"></span> DIAMOND DISTRICT</span></footer>
+
+  <div class="modal-backdrop" id="productModal" hidden>
+    <article class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="close-modal" id="closeModal" aria-label="Cerrar">×</button>
+      <div id="modalVisual" class="modal-visual"></div>
+      <div class="modal-info"><p id="modalBrand" class="eyebrow"></p><h2 id="modalName"></h2><p id="modalMeta" class="muted"></p><p id="modalDescription" class="modal-description"></p>
+        <div class="notes-grid"><div><small>SALIDA</small><p id="modalTop"></p></div><div><small>CORAZÓN</small><p id="modalHeart"></p></div><div><small>FONDO</small><p id="modalBase"></p></div></div>
+        <div class="performance"><span id="modalLongevity"></span><span id="modalOccasion"></span></div>
+        <div class="modal-buy"><strong id="modalPrice"></strong><a id="modalWhatsapp" class="button button-light" target="_blank" rel="noopener">Consultar por WhatsApp ↗</a></div>
+      </div>
+    </article>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

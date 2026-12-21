@@ -11,7 +11,7 @@ function imageMarkup(p, cls="") {
 }
 function escapeHtml(v=""){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function escapeAttr(v=""){return escapeHtml(v);}
-function waLink(p){const msg=`Hola, me interesa ${p.brand} ${p.name} (${p.size||"presentación por confirmar"}). Pregunta por nuestros precios.\nFragancias 100% originales\n#fyp #perfumes #tuestilotuesencia`;return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;}
+function waLink(p){const msg=`Hola, me interesa ${p.brand} ${p.name} (${p.size||"presentación por confirmar"}). ¿Me pueden compartir información y precio?`;return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;}
 function priceMarkup(p){if(!SHOW_PRICES || p.showPrice===false)return '<span class="ask-price">Pregunta por nuestros precios</span>';const now=finalPrice(p);return p.discountPercent>0?`<span class="price"><del>${money(p.price)}</del>${money(now)}</span>`:`<span class="price">${money(now)}</span>`;}
 function populateBrands(){const brands=[...new Set(products.map(p=>p.brand).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));$("#brandFilter").innerHTML='<option value="">Todas las marcas</option>'+brands.map(b=>`<option>${escapeHtml(b)}</option>`).join("");}
 function filtered(){const q=$("#search").value.trim().toLowerCase(),brand=$("#brandFilter").value,gender=$("#genderFilter").value,category=$("#categoryFilter").value;return products.filter(p=>{const hay=[p.name,p.brand,p.description,...(p.top||[]),...(p.heart||[]),...(p.base||[])].join(" ").toLowerCase();return (!q||hay.includes(q))&&(!brand||p.brand===brand)&&(!gender||p.gender===gender)&&(!category||p.category===category);});}

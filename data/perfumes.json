@@ -10,7 +10,7 @@
     "price": 2850,
     "discountPercent": 0,
     "stock": 5,
-    "image": "",
+    "image": "assets/perfumes/dior-sauvage-edp.jpg",
     "description": "Una composición intensa y fresca con carácter ambarado y especiado.",
     "top": [
       "Bergamota de Calabria"
@@ -39,7 +39,7 @@
     "price": 2750,
     "discountPercent": 0,
     "stock": 4,
-    "image": "",
+    "image": "assets/perfumes/jpg-le-male-le-parfum.jpg",
     "description": "Un perfil cálido y elegante que combina especias, lavanda y vainilla.",
     "top": [
       "Cardamomo"
@@ -99,7 +99,7 @@
     "price": 2150,
     "discountPercent": 0,
     "stock": 5,
-    "image": "",
+    "image": "assets/perfumes/%20versace-eros-edt.jpg",
     "description": "Una fragancia vibrante, dulce y aromática con presencia marcada.",
     "top": [
       "Menta",
@@ -131,7 +131,7 @@
     "price": 6200,
     "discountPercent": 0,
     "stock": 2,
-    "image": "",
+    "image": "assets/perfumes/tom-ford-oud-wood.jpg",
     "description": "Maderas preciosas, especias suaves y una elegancia discreta.",
     "top": [
       "Pimienta rosa",
@@ -161,7 +161,7 @@
     "price": 5900,
     "discountPercent": 0,
     "stock": 2,
-    "image": "",
+    "image": "assets/perfumes/pdm-layton.jpg",
     "description": "Una mezcla envolvente de manzana, lavanda, vainilla y maderas.",
     "top": [
       "Manzana",
@@ -192,7 +192,7 @@
     "price": 3600,
     "discountPercent": 0,
     "stock": 2,
-    "image": "",
+    "image": "assets/perfumes/maison-margiela-jazz-club.jpg",
     "description": "Acordes cálidos de ron, tabaco y vainilla con aire íntimo.",
     "top": [
       "Pimienta rosa",
@@ -222,7 +222,7 @@
     "price": 7900,
     "discountPercent": 0,
     "stock": 1,
-    "image": "",
+    "image": "assets/perfumes/creed-aventus.jpg",
     "description": "Una firma afrutada y ahumada con carácter sofisticado.",
     "top": [
       "Piña",
@@ -254,7 +254,7 @@
     "price": 850,
     "discountPercent": 0,
     "stock": 8,
-    "image": "",
+    "image": "assets/perfumes/lattafa-asad.jpg",
     "description": "Un aroma especiado y ambarado con un fondo dulce y profundo.",
     "top": [
       "Pimienta negra",
@@ -285,7 +285,7 @@
     "price": 1150,
     "discountPercent": 0,
     "stock": 7,
-    "image": "",
+    "image": "assets/perfumes/%20armaf-club-de-nuit.jpg",
     "description": "Salida cítrica potente con evolución amaderada y ahumada.",
     "top": [
       "Limón",
@@ -317,7 +317,7 @@
     "price": 1050,
     "discountPercent": 0,
     "stock": 6,
-    "image": "",
+    "image": "assets/perfumes/%20afnan-9pm.jpg",
     "description": "Dulce, especiada y nocturna, con una base cálida de vainilla.",
     "top": [
       "Manzana",
@@ -349,7 +349,7 @@
     "price": 1450,
     "discountPercent": 0,
     "stock": 3,
-    "image": "",
+    "image": "assets/perfumes/swiss-arabian-shaghaf-oud.jpg",
     "description": "Oud intenso con rosa, azafrán y un dulzor envolvente.",
     "top": [
       "Azafrán"
@@ -379,7 +379,7 @@
     "price": 3600,
     "discountPercent": 0,
     "stock": 2,
-    "image": "",
+    "image": "assets/perfumes/chanel-chance-eau-tendre.jpg",
     "description": "Una estela luminosa, floral y afrutada de sensación delicada.",
     "top": [
       "Membrillo",
@@ -409,7 +409,7 @@
     "price": 2850,
     "discountPercent": 0,
     "stock": 3,
-    "image": "",
+    "image": "assets/perfumes/armani-acqua-di-gio-profondo.jpg",
     "description": "Un acorde marino aromático con profundidad mineral y amaderada.",
     "top": [
       "Notas marinas",
@@ -439,7 +439,7 @@
     "price": 2300,
     "discountPercent": 0,
     "stock": 4,
-    "image": "",
+    "image": "assets/perfumes/%20rabanne-invictus.jpg",
     "description": "Frescura acuática y cítrica sobre una base amaderada y ambarada.",
     "top": [
       "Toronja",
@@ -469,7 +469,7 @@
     "price": 2800,
     "discountPercent": 0,
     "stock": 2,
-    "image": "",
+    "image": "assets/perfumes/givenchy-linterdit.jpg",
     "description": "Flores blancas contrastadas con un fondo oscuro y terroso.",
     "top": [
       "Pera",

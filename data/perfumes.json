@@ -1,0 +1,493 @@
+[
+  {
+    "id": "dior-sauvage-edp",
+    "brand": "Dior",
+    "name": "Sauvage Eau de Parfum",
+    "category": "Diseñador",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 2850,
+    "discountPercent": 0,
+    "stock": 5,
+    "image": "",
+    "description": "Una composición intensa y fresca con carácter ambarado y especiado.",
+    "top": [
+      "Bergamota de Calabria"
+    ],
+    "heart": [
+      "Pimienta de Sichuan",
+      "Lavanda"
+    ],
+    "base": [
+      "Ambroxan",
+      "Vainilla"
+    ],
+    "longevity": "Alta",
+    "occasion": "Día y noche",
+    "moment": "Versátil",
+    "climate": "Todo clima"
+  },
+  {
+    "id": "jpg-le-male-le-parfum",
+    "brand": "Jean Paul Gaultier",
+    "name": "Le Male Le Parfum",
+    "category": "Diseñador",
+    "gender": "Hombre",
+    "size": "125 ml",
+    "concentration": "Eau de Parfum Intense",
+    "price": 2750,
+    "discountPercent": 0,
+    "stock": 4,
+    "image": "",
+    "description": "Un perfil cálido y elegante que combina especias, lavanda y vainilla.",
+    "top": [
+      "Cardamomo"
+    ],
+    "heart": [
+      "Lavanda",
+      "Iris"
+    ],
+    "base": [
+      "Vainilla",
+      "Notas amaderadas"
+    ],
+    "longevity": "Alta",
+    "occasion": "Noche y ocasiones especiales",
+    "moment": "Noche",
+    "climate": "Frío"
+  },
+  {
+    "id": "ysl-y-edp",
+    "brand": "Yves Saint Laurent",
+    "name": "Y Eau de Parfum",
+    "category": "Diseñador",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 2950,
+    "discountPercent": 0,
+    "stock": 3,
+    "image": "",
+    "description": "Frescura aromática con una base amaderada limpia y moderna.",
+    "top": [
+      "Manzana",
+      "Jengibre"
+    ],
+    "heart": [
+      "Salvia",
+      "Bayas de enebro"
+    ],
+    "base": [
+      "Vetiver",
+      "Haba tonka",
+      "Cedro"
+    ],
+    "longevity": "Alta",
+    "occasion": "Uso diario",
+    "moment": "Día",
+    "climate": "Primavera y verano"
+  },
+  {
+    "id": "versace-eros-edt",
+    "brand": "Versace",
+    "name": "Eros Eau de Toilette",
+    "category": "Diseñador",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Toilette",
+    "price": 2150,
+    "discountPercent": 0,
+    "stock": 5,
+    "image": "",
+    "description": "Una fragancia vibrante, dulce y aromática con presencia marcada.",
+    "top": [
+      "Menta",
+      "Limón",
+      "Manzana verde"
+    ],
+    "heart": [
+      "Haba tonka",
+      "Geranio"
+    ],
+    "base": [
+      "Vainilla",
+      "Cedro",
+      "Musgo"
+    ],
+    "longevity": "Media-alta",
+    "occasion": "Salidas y noche",
+    "moment": "Noche",
+    "climate": "Todo clima"
+  },
+  {
+    "id": "tom-ford-oud-wood",
+    "brand": "Tom Ford",
+    "name": "Oud Wood",
+    "category": "Nicho",
+    "gender": "Unisex",
+    "size": "50 ml",
+    "concentration": "Eau de Parfum",
+    "price": 6200,
+    "discountPercent": 0,
+    "stock": 2,
+    "image": "",
+    "description": "Maderas preciosas, especias suaves y una elegancia discreta.",
+    "top": [
+      "Pimienta rosa",
+      "Cardamomo"
+    ],
+    "heart": [
+      "Oud",
+      "Sándalo"
+    ],
+    "base": [
+      "Ámbar",
+      "Haba tonka"
+    ],
+    "longevity": "Media-alta",
+    "occasion": "Formal y noche",
+    "moment": "Noche",
+    "climate": "Frío"
+  },
+  {
+    "id": "pdm-layton",
+    "brand": "Parfums de Marly",
+    "name": "Layton",
+    "category": "Nicho",
+    "gender": "Unisex",
+    "size": "125 ml",
+    "concentration": "Eau de Parfum",
+    "price": 5900,
+    "discountPercent": 0,
+    "stock": 2,
+    "image": "",
+    "description": "Una mezcla envolvente de manzana, lavanda, vainilla y maderas.",
+    "top": [
+      "Manzana",
+      "Bergamota"
+    ],
+    "heart": [
+      "Lavanda",
+      "Geranio"
+    ],
+    "base": [
+      "Vainilla",
+      "Pimienta",
+      "Maderas"
+    ],
+    "longevity": "Alta",
+    "occasion": "Versátil y noche",
+    "moment": "Tarde y noche",
+    "climate": "Otoño e invierno"
+  },
+  {
+    "id": "maison-margiela-jazz-club",
+    "brand": "Maison Margiela",
+    "name": "Replica Jazz Club",
+    "category": "Nicho",
+    "gender": "Unisex",
+    "size": "100 ml",
+    "concentration": "Eau de Toilette",
+    "price": 3600,
+    "discountPercent": 0,
+    "stock": 2,
+    "image": "",
+    "description": "Acordes cálidos de ron, tabaco y vainilla con aire íntimo.",
+    "top": [
+      "Pimienta rosa",
+      "Neroli"
+    ],
+    "heart": [
+      "Ron",
+      "Salvia"
+    ],
+    "base": [
+      "Tabaco",
+      "Vainilla"
+    ],
+    "longevity": "Media",
+    "occasion": "Noche",
+    "moment": "Noche",
+    "climate": "Frío"
+  },
+  {
+    "id": "creed-aventus",
+    "brand": "Creed",
+    "name": "Aventus",
+    "category": "Nicho",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 7900,
+    "discountPercent": 0,
+    "stock": 1,
+    "image": "",
+    "description": "Una firma afrutada y ahumada con carácter sofisticado.",
+    "top": [
+      "Piña",
+      "Bergamota",
+      "Grosella negra"
+    ],
+    "heart": [
+      "Abedul",
+      "Jazmín"
+    ],
+    "base": [
+      "Musgo de roble",
+      "Almizcle",
+      "Ámbar gris"
+    ],
+    "longevity": "Alta",
+    "occasion": "Versátil",
+    "moment": "Día y noche",
+    "climate": "Todo clima"
+  },
+  {
+    "id": "lattafa-asad",
+    "brand": "Lattafa",
+    "name": "Asad",
+    "category": "Árabe",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 850,
+    "discountPercent": 0,
+    "stock": 8,
+    "image": "",
+    "description": "Un aroma especiado y ambarado con un fondo dulce y profundo.",
+    "top": [
+      "Pimienta negra",
+      "Tabaco"
+    ],
+    "heart": [
+      "Pachulí",
+      "Iris"
+    ],
+    "base": [
+      "Vainilla",
+      "Ámbar",
+      "Maderas secas"
+    ],
+    "longevity": "Alta",
+    "occasion": "Noche y clima fresco",
+    "moment": "Noche",
+    "climate": "Otoño e invierno"
+  },
+  {
+    "id": "armaf-club-de-nuit-intense",
+    "brand": "Armaf",
+    "name": "Club de Nuit Intense Man",
+    "category": "Árabe",
+    "gender": "Hombre",
+    "size": "105 ml",
+    "concentration": "Eau de Toilette",
+    "price": 1150,
+    "discountPercent": 0,
+    "stock": 7,
+    "image": "",
+    "description": "Salida cítrica potente con evolución amaderada y ahumada.",
+    "top": [
+      "Limón",
+      "Piña",
+      "Bergamota"
+    ],
+    "heart": [
+      "Abedul",
+      "Jazmín"
+    ],
+    "base": [
+      "Almizcle",
+      "Pachulí",
+      "Ámbar gris"
+    ],
+    "longevity": "Alta",
+    "occasion": "Versátil",
+    "moment": "Día y noche",
+    "climate": "Todo clima"
+  },
+  {
+    "id": "afnan-9pm",
+    "brand": "Afnan",
+    "name": "9PM",
+    "category": "Árabe",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 1050,
+    "discountPercent": 0,
+    "stock": 6,
+    "image": "",
+    "description": "Dulce, especiada y nocturna, con una base cálida de vainilla.",
+    "top": [
+      "Manzana",
+      "Canela",
+      "Bergamota"
+    ],
+    "heart": [
+      "Flor de azahar",
+      "Lavanda"
+    ],
+    "base": [
+      "Vainilla",
+      "Haba tonka",
+      "Ámbar"
+    ],
+    "longevity": "Alta",
+    "occasion": "Noche y salidas",
+    "moment": "Noche",
+    "climate": "Frío"
+  },
+  {
+    "id": "swiss-arabian-shaghaf-oud",
+    "brand": "Swiss Arabian",
+    "name": "Shaghaf Oud",
+    "category": "Árabe",
+    "gender": "Unisex",
+    "size": "75 ml",
+    "concentration": "Eau de Parfum",
+    "price": 1450,
+    "discountPercent": 0,
+    "stock": 3,
+    "image": "",
+    "description": "Oud intenso con rosa, azafrán y un dulzor envolvente.",
+    "top": [
+      "Azafrán"
+    ],
+    "heart": [
+      "Rosa",
+      "Oud"
+    ],
+    "base": [
+      "Praliné",
+      "Vainilla",
+      "Oud"
+    ],
+    "longevity": "Muy alta",
+    "occasion": "Noche",
+    "moment": "Noche",
+    "climate": "Frío"
+  },
+  {
+    "id": "chanel-chance-eau-tendre",
+    "brand": "Chanel",
+    "name": "Chance Eau Tendre",
+    "category": "Diseñador",
+    "gender": "Mujer",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 3600,
+    "discountPercent": 0,
+    "stock": 2,
+    "image": "",
+    "description": "Una estela luminosa, floral y afrutada de sensación delicada.",
+    "top": [
+      "Membrillo",
+      "Toronja"
+    ],
+    "heart": [
+      "Jazmín",
+      "Jacinto"
+    ],
+    "base": [
+      "Almizcle blanco",
+      "Ámbar"
+    ],
+    "longevity": "Media",
+    "occasion": "Día y ocasiones especiales",
+    "moment": "Día",
+    "climate": "Primavera y verano"
+  },
+  {
+    "id": "armani-acqua-di-gio-profondo",
+    "brand": "Giorgio Armani",
+    "name": "Acqua di Giò Profondo",
+    "category": "Diseñador",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Parfum",
+    "price": 2850,
+    "discountPercent": 0,
+    "stock": 3,
+    "image": "",
+    "description": "Un acorde marino aromático con profundidad mineral y amaderada.",
+    "top": [
+      "Notas marinas",
+      "Mandarina verde"
+    ],
+    "heart": [
+      "Romero",
+      "Lavanda"
+    ],
+    "base": [
+      "Pachulí",
+      "Almizcle"
+    ],
+    "longevity": "Media-alta",
+    "occasion": "Día y calor",
+    "moment": "Día",
+    "climate": "Primavera y verano"
+  },
+  {
+    "id": "rabanne-invictus",
+    "brand": "Rabanne",
+    "name": "Invictus",
+    "category": "Diseñador",
+    "gender": "Hombre",
+    "size": "100 ml",
+    "concentration": "Eau de Toilette",
+    "price": 2300,
+    "discountPercent": 0,
+    "stock": 4,
+    "image": "",
+    "description": "Frescura acuática y cítrica sobre una base amaderada y ambarada.",
+    "top": [
+      "Toronja",
+      "Notas marinas"
+    ],
+    "heart": [
+      "Laurel",
+      "Jazmín"
+    ],
+    "base": [
+      "Ámbar gris",
+      "Madera de guayaco"
+    ],
+    "longevity": "Media-alta",
+    "occasion": "Diario y casual",
+    "moment": "Día",
+    "climate": "Primavera y verano"
+  },
+  {
+    "id": "givenchy-linterdit",
+    "brand": "Givenchy",
+    "name": "L'Interdit",
+    "category": "Diseñador",
+    "gender": "Mujer",
+    "size": "80 ml",
+    "concentration": "Eau de Parfum",
+    "price": 2800,
+    "discountPercent": 0,
+    "stock": 2,
+    "image": "",
+    "description": "Flores blancas contrastadas con un fondo oscuro y terroso.",
+    "top": [
+      "Pera",
+      "Bergamota"
+    ],
+    "heart": [
+      "Flor de azahar",
+      "Jazmín",
+      "Nardos"
+    ],
+    "base": [
+      "Pachulí",
+      "Vetiver",
+      "Vainilla"
+    ],
+    "longevity": "Alta",
+    "occasion": "Día y noche",
+    "moment": "Versátil",
+    "climate": "Todo clima"
+  }
+]

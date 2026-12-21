@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = ""; // Configura tu número con código de país, sin + ni espacios. Ejemplo: 525512345678
+const WHATSAPP_NUMBER = "5566775699"; // Configura tu número con código de país, sin + ni espacios. Ejemplo: 525512345678
 const SHOW_PRICES = true;
 let products = [];
 let activeProduct = null;

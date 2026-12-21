@@ -8,7 +8,7 @@
     "size": "100 ml",
     "concentration": "Eau de Parfum",
     "price": 2850,
-    "discountPercent": 10,
+    "discountPercent": 0,
     "stock": 5,
     "image": "assets/perfumes/dior-sauvage-edp.jpg",
     "description": "Una composición intensa y fresca con carácter ambarado y especiado.",
